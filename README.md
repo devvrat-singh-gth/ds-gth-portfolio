@@ -13,7 +13,7 @@ A modern, responsive, and visual/animated developer portfolio built using **Next
 * 🔐 Anti-spam protection (Honeypot + validation)
 * 🔔 Toast notifications for UX feedback
 * ⏱️ Request timeout handling for better reliability
-* 
+  
 ---
 
 ## 🧠 Tech Stack
